@@ -13,7 +13,7 @@ Our Protocol has an another name termed as **SaveMe Protocol**
 - **Automatic Self-Destruct Mechanism**: Engages when threats are detected, ensuring asset safety.
 - **Instant Liquidity Conversion and Fund Recovery**: Swiftly converts assets to stable forms and returns them to the owner.
 - **Protected Wallet Creation**: Facilitates the creation of wallets with automated monitoring.
-- **Transaction Monitoring Dashboard**: Provides a user-friendly interface for tracking transaction histories.
+- **Transaction Monitoring Dashboard**: Provides a user-friendly interface for tracking transaction historie.
 
 ![SaveMe Protocol Overview - visual selection (1)](https://github.com/user-attachments/assets/bc608e78-8a16-45b0-bde2-d4e8f1cc4ddf)
 
